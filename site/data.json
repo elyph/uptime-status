@@ -1,24 +1,18 @@
 {
-  "generatedAt": "2026-12-25T10:55:01.402Z",
+  "generatedAt": "2026-12-25T17:28:04.356Z",
   "targets": [
     {
       "name": "GitHub Status",
       "url": "https://www.githubstatus.com/api/v2/status.json",
       "last": {
-        "t": "2026-12-25T10:55:01.370Z",
+        "t": "2026-12-25T17:28:04.329Z",
         "ok": true,
         "status": 200,
-        "ms": 139
+        "ms": 114
       },
       "uptime24h": 99.7,
       "p95ms24h": 231,
       "history": [
-        {
-          "t": "2026-10-13T18:14:26.974Z",
-          "ok": true,
-          "status": 200,
-          "ms": 125
-        },
         {
           "t": "2026-10-13T22:48:24.401Z",
           "ok": true,
@@ -1740,6 +1734,12 @@
           "ok": true,
           "status": 200,
           "ms": 139
+        },
+        {
+          "t": "2026-12-25T17:28:04.329Z",
+          "ok": true,
+          "status": 200,
+          "ms": 114
         }
       ]
     },
@@ -1747,20 +1747,14 @@
       "name": "Google 204",
       "url": "https://www.google.com/generate_204",
       "last": {
-        "t": "2026-12-25T10:55:01.402Z",
+        "t": "2026-12-25T17:28:04.356Z",
         "ok": true,
         "status": 204,
-        "ms": 31
+        "ms": 27
       },
       "uptime24h": 100,
       "p95ms24h": 71,
       "history": [
-        {
-          "t": "2026-10-13T18:14:26.997Z",
-          "ok": true,
-          "status": 204,
-          "ms": 22
-        },
         {
           "t": "2026-10-13T22:48:24.473Z",
           "ok": true,
@@ -3482,6 +3476,12 @@
           "ok": true,
           "status": 204,
           "ms": 31
+        },
+        {
+          "t": "2026-12-25T17:28:04.356Z",
+          "ok": true,
+          "status": 204,
+          "ms": 27
         }
       ]
     }
